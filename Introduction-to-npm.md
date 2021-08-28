@@ -17,15 +17,21 @@ package-lock.json : Keep package information with the complete details of the de
 
  &nbsp; &nbsp; &nbsp; &nbsp; This will generate package.json file 
 
-2. install dependencies
+4. install dependencies
 > * npm install  &nbsp; Install dependencies.
 > * npm install --save-dev <dependencies> &nbsp;&nbsp; Install development dependencies.
 >> * npm -i -D <dependencies>
 > * npm install --save <dependencies> &nbsp;&nbsp; Install development dependencies and save in package.json.
 > * npm install --save -g <dependencies>  &nbsp;&nbsp; Install dependencies globlally.
 >> * npm -i -g <dependencies>
-3. remove dependencies 
+5. remove dependencies 
 > * npm remove <dependency> 
 > * npm uninstall <dependency>
+6. Versioning of dependencies 
+> * ~
+> * ^
+
+7. NPX   
+> - npx cowsay "Hello world"
 
 
