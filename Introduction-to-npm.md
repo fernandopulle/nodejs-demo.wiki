@@ -1,7 +1,7 @@
 NPM is a package manager software for Node.js currently owned by Github. 
 
-package.json : Keep package information of the project 
-package-lock.json : Keep package information with the complete details of the dependencies including versions, checksums
+package.json : Keep package information of the project <br/>
+package-lock.json : Keep package information with the complete details of the dependencies including version number, checksums etc.
 ***
 
 1. Check installed version
